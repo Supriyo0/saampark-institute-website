@@ -33,11 +33,12 @@ export function Footer({ overview }: FooterProps) {
             {/* Brand Column */}
             <div className="space-y-3.5">
               <div className="flex items-center gap-3.5">
-                <div className="rounded-2xl bg-white/95 backdrop-blur-md p-2 shadow-lg border border-white shrink-0">
+                <div className="relative flex items-center justify-center shrink-0 p-1">
+                  <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.58)_0%,rgba(255,255,255,0.16)_52%,transparent_75%)]" />
                   <img
                     src="/logo.png"
                     alt="Saampark Institute"
-                    className="h-14 w-auto object-contain"
+                    className="relative h-16 w-auto object-contain drop-shadow-[0_0_6px_rgba(255,255,255,0.9)]"
                   />
                 </div>
                 <div>
