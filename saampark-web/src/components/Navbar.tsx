@@ -1,12 +1,14 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import {
   Award,
   BookOpen,
   BookUser,
   CalendarClock,
+  ChevronDown,
   GraduationCap,
   Home,
+  LogIn,
   Megaphone,
   Menu,
   Users,
@@ -25,6 +27,18 @@ const navLinks = [
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [loginMenuOpen, setLoginMenuOpen] = useState(false);
+  const loginRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (loginRef.current && !loginRef.current.contains(e.target as Node)) {
+        setLoginMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 px-3 pt-2 sm:px-6">
@@ -71,26 +85,46 @@ export function Navbar() {
             ))}
           </div>
 
-          {/* Desktop CTAs */}
-          <div className="hidden lg:flex items-center gap-2 shrink-0">
-            <a
-              href={LMS_ROUTES.studentLogin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl glass-pill px-3 py-1.5 text-xs xl:text-sm font-semibold text-[#0B2545] hover:bg-white transition whitespace-nowrap"
+          {/* Desktop Single Login Button with Portal Menu */}
+          <div ref={loginRef} className="hidden lg:block relative shrink-0">
+            <button
+              type="button"
+              onClick={() => setLoginMenuOpen((prev) => !prev)}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#0B2545] to-[#133C6E] px-4 py-1.5 text-xs xl:text-sm font-semibold text-white shadow-sm hover:brightness-110 transition whitespace-nowrap"
             >
-              <GraduationCap className="h-3.5 w-3.5 xl:h-4 xl:w-4 text-[#2E8B00]" />
-              Student Login
-            </a>
-            <a
-              href={LMS_ROUTES.teacherLogin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#0B2545] to-[#133C6E] px-3 py-1.5 text-xs xl:text-sm font-semibold text-white shadow-sm hover:brightness-110 transition whitespace-nowrap"
-            >
-              <BookUser className="h-3.5 w-3.5 xl:h-4 xl:w-4 text-emerald-300" />
-              Teacher Login
-            </a>
+              <LogIn className="h-3.5 w-3.5 xl:h-4 xl:w-4 text-emerald-300" />
+              Login
+              <ChevronDown
+                className={`h-3.5 w-3.5 transition-transform ${
+                  loginMenuOpen ? 'rotate-180' : ''
+                }`}
+              />
+            </button>
+
+            {loginMenuOpen && (
+              <div className="absolute right-0 mt-2 w-48 rounded-2xl glass-panel-strong p-1.5 shadow-2xl space-y-1 z-50">
+                <a
+                  href={LMS_ROUTES.studentLogin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setLoginMenuOpen(false)}
+                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-bold text-[#0B2545] hover:bg-white/80 transition"
+                >
+                  <GraduationCap className="h-4 w-4 text-[#2E8B00]" />
+                  Student Login
+                </a>
+                <a
+                  href={LMS_ROUTES.teacherLogin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setLoginMenuOpen(false)}
+                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-bold text-[#0B2545] hover:bg-white/80 transition"
+                >
+                  <BookUser className="h-4 w-4 text-[#0B2545]" />
+                  Teacher Login
+                </a>
+              </div>
+            )}
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -129,25 +163,43 @@ export function Navbar() {
               );
             })}
 
-            <div className="pt-2 grid grid-cols-2 gap-2">
-              <a
-                href={LMS_ROUTES.studentLogin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-1.5 rounded-xl glass-pill py-2.5 text-xs sm:text-sm font-semibold text-[#0B2545]"
+            <div className="pt-2">
+              <button
+                type="button"
+                onClick={() => setLoginMenuOpen((prev) => !prev)}
+                className="w-full flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#0B2545] to-[#133C6E] py-2.5 text-sm font-semibold text-white shadow-sm"
               >
-                <GraduationCap className="h-4 w-4 text-[#2E8B00]" />
-                Student Login
-              </a>
-              <a
-                href={LMS_ROUTES.teacherLogin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-[#0B2545] to-[#133C6E] py-2.5 text-xs sm:text-sm font-semibold text-white shadow-sm"
-              >
-                <BookUser className="h-4 w-4 text-emerald-300" />
-                Teacher Login
-              </a>
+                <LogIn className="h-4 w-4 text-emerald-300" />
+                Login
+                <ChevronDown
+                  className={`h-4 w-4 transition-transform ${
+                    loginMenuOpen ? 'rotate-180' : ''
+                  }`}
+                />
+              </button>
+
+              {loginMenuOpen && (
+                <div className="mt-2 grid grid-cols-2 gap-2">
+                  <a
+                    href={LMS_ROUTES.studentLogin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-1.5 rounded-xl glass-pill py-2 text-xs font-bold text-[#0B2545]"
+                  >
+                    <GraduationCap className="h-4 w-4 text-[#2E8B00]" />
+                    Student
+                  </a>
+                  <a
+                    href={LMS_ROUTES.teacherLogin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-1.5 rounded-xl glass-pill py-2 text-xs font-bold text-[#0B2545]"
+                  >
+                    <BookUser className="h-4 w-4 text-[#0B2545]" />
+                    Teacher
+                  </a>
+                </div>
+              )}
             </div>
           </div>
         )}

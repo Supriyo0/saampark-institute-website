@@ -117,11 +117,13 @@ export function HeroSlider() {
           <div className="hidden lg:flex lg:col-span-5 justify-center">
             <div className="w-full max-w-sm rounded-3xl bg-white/14 backdrop-blur-2xl border border-white/30 p-6 shadow-2xl">
               <div className="flex items-center gap-4">
-                <img
-                  src="/logo.png"
-                  alt="Saampark Institute"
-                  className="h-20 w-auto object-contain shrink-0 drop-shadow-[0_2px_12px_rgba(255,255,255,0.55)]"
-                />
+                <div className="rounded-2xl bg-white/95 backdrop-blur-md p-2 shadow-lg border border-white shrink-0">
+                  <img
+                    src="/logo.png"
+                    alt="Saampark Institute"
+                    className="h-16 w-auto object-contain"
+                  />
+                </div>
                 <div>
                   <p className="font-display text-lg font-bold text-white">
                     Saampark LMS
