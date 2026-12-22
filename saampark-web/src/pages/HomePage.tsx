@@ -124,8 +124,8 @@ export function HomePage({ overview }: HomePageProps) {
       <HeroSlider />
 
       {/* 2. Feature Highlights Strip */}
-      <section className="px-3 sm:px-6">
-        <div className="mx-auto max-w-7xl w-full overflow-hidden rounded-2xl glass-panel px-2.5 py-2.5 sm:px-6 sm:py-3">
+      <section className="px-2 sm:px-3">
+        <div className="w-full w-full overflow-hidden rounded-2xl glass-panel px-2.5 py-2.5 sm:px-6 sm:py-3">
           <div className="flex overflow-x-auto no-scrollbar gap-2.5 sm:grid sm:grid-cols-3 lg:grid-cols-5 sm:gap-3 snap-x">
             {FEATURES.map((feat) => {
               const Icon = feat.icon;
@@ -148,16 +148,16 @@ export function HomePage({ overview }: HomePageProps) {
       </section>
 
       {error && (
-        <div className="px-3 sm:px-6">
-          <div className="mx-auto max-w-7xl">
+        <div className="px-2 sm:px-3">
+          <div className="w-full">
             <ErrorBanner message={error} onRetry={() => loadHomeData(false)} />
           </div>
         </div>
       )}
 
       {/* 3. Explore Categories & Subjects (Desktop Color Cards + Mobile Collapsible Accordions) */}
-      <section className="px-3 sm:px-6">
-        <div className="mx-auto max-w-7xl space-y-6">
+      <section className="px-2 sm:px-3">
+        <div className="w-full space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div>
               <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#2E8B00]">
@@ -363,8 +363,8 @@ export function HomePage({ overview }: HomePageProps) {
       </section>
 
       {/* 4. Published Courses Grid */}
-      <section className="px-3 sm:px-6">
-        <div className="mx-auto max-w-7xl space-y-6">
+      <section className="px-2 sm:px-3">
+        <div className="w-full space-y-6">
           <div className="flex items-end justify-between gap-3">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-[#2E8B00]">
@@ -401,8 +401,8 @@ export function HomePage({ overview }: HomePageProps) {
       </section>
 
       {/* 5. About Us + Upcoming Live Classes Split */}
-      <section className="px-3 sm:px-6">
-        <div className="mx-auto max-w-7xl grid gap-5 sm:gap-6 lg:grid-cols-12">
+      <section className="px-2 sm:px-3">
+        <div className="w-full grid gap-5 sm:gap-6 lg:grid-cols-12">
           {/* About Us Card */}
           <div className="lg:col-span-5 rounded-3xl glass-navy text-white p-5 sm:p-8 flex flex-col justify-between gap-5">
             <div className="space-y-3">
@@ -514,8 +514,8 @@ export function HomePage({ overview }: HomePageProps) {
       </section>
 
       {/* 6. Our Teachers + Notice Board Split */}
-      <section className="px-3 sm:px-6">
-        <div className="mx-auto max-w-7xl grid gap-5 sm:gap-6 lg:grid-cols-12">
+      <section className="px-2 sm:px-3">
+        <div className="w-full grid gap-5 sm:gap-6 lg:grid-cols-12">
           {/* Teachers */}
           <div className="lg:col-span-7 rounded-3xl glass-panel p-5 sm:p-8 space-y-4 sm:space-y-5">
             <div className="flex items-center justify-between">
@@ -640,8 +640,8 @@ export function HomePage({ overview }: HomePageProps) {
 
       {/* 7. Live Stats Bar (from /overview) */}
       {overview && (
-        <section className="px-3 sm:px-6">
-          <div className="mx-auto max-w-7xl rounded-3xl glass-navy text-white p-4 sm:p-8">
+        <section className="px-2 sm:px-3">
+          <div className="w-full rounded-3xl glass-navy text-white p-4 sm:p-8">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
               {[
                 {
@@ -690,8 +690,8 @@ export function HomePage({ overview }: HomePageProps) {
 
       {/* 8. Accepted Payment Methods (from /overview) */}
       {overview?.paymentMethods?.methods && overview.paymentMethods.methods.length > 0 && (
-        <section className="px-3 sm:px-6">
-          <div className="mx-auto max-w-7xl rounded-3xl glass-panel p-5 sm:p-8 space-y-4 sm:space-y-5">
+        <section className="px-2 sm:px-3">
+          <div className="w-full rounded-3xl glass-panel p-5 sm:p-8 space-y-4 sm:space-y-5">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
                 <CreditCard className="h-5 w-5 text-[#2E8B00]" />

@@ -58,7 +58,7 @@ export function CourseDetailPage() {
   if (loading) {
     return (
       <div className="px-3 py-8 sm:px-6">
-        <div className="mx-auto max-w-7xl">
+        <div className="w-full">
           <LoadingCards count={3} />
         </div>
       </div>
@@ -68,7 +68,7 @@ export function CourseDetailPage() {
   if (error || !course) {
     return (
       <div className="px-3 py-8 sm:px-6">
-        <div className="mx-auto max-w-4xl space-y-4">
+        <div className="w-full space-y-4">
           <Link
             to="/courses"
             className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B2545]"
@@ -86,7 +86,7 @@ export function CourseDetailPage() {
 
   return (
     <div className="px-3 py-8 sm:px-6">
-      <div className="mx-auto max-w-7xl space-y-8">
+      <div className="w-full space-y-8">
         <Link
           to="/courses"
           className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B2545] hover:text-[#2E8B00] transition"

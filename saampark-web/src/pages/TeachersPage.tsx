@@ -34,7 +34,7 @@ export function TeachersPage() {
 
   return (
     <div className="px-3 py-8 sm:px-6">
-      <div className="mx-auto max-w-7xl space-y-6">
+      <div className="w-full space-y-6">
         <div className="rounded-3xl glass-panel p-6 sm:p-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-[#2E8B00]">

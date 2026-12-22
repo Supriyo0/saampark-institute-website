@@ -56,7 +56,7 @@ export function HeroSlider() {
 
   return (
     <section className="px-3 pt-4 sm:px-6">
-      <div className="mx-auto max-w-7xl relative overflow-hidden rounded-3xl bg-[#0B2545] text-white shadow-2xl border border-white/30">
+      <div className="w-full relative overflow-hidden rounded-3xl bg-[#0B2545] text-white shadow-2xl border border-white/30">
         {/* Background Photo Layer */}
         {SLIDES.map((item, idx) => (
           <img

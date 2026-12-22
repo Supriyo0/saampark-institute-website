@@ -41,8 +41,8 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 px-3 pt-2 sm:px-6">
-      <nav className="mx-auto max-w-7xl rounded-2xl glass-panel-strong px-3.5 py-1.5 sm:px-5 sm:py-2">
+    <header className="sticky top-0 z-50 px-2 pt-2 sm:px-3">
+      <nav className="w-full rounded-2xl glass-panel-strong px-3.5 py-1.5 sm:px-5 sm:py-2">
         <div className="flex items-center justify-between gap-3">
           {/* Brand Logo */}
           <Link

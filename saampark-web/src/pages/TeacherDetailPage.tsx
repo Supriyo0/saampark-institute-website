@@ -37,7 +37,7 @@ export function TeacherDetailPage() {
   if (loading) {
     return (
       <div className="px-3 py-8 sm:px-6">
-        <div className="mx-auto max-w-5xl">
+        <div className="w-full">
           <LoadingCards count={2} />
         </div>
       </div>
@@ -47,7 +47,7 @@ export function TeacherDetailPage() {
   if (error || !teacher) {
     return (
       <div className="px-3 py-8 sm:px-6">
-        <div className="mx-auto max-w-4xl space-y-4">
+        <div className="w-full space-y-4">
           <Link to="/teachers" className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B2545]">
             <ArrowLeft className="h-4 w-4" /> Back to Teachers
           </Link>
@@ -59,7 +59,7 @@ export function TeacherDetailPage() {
 
   return (
     <div className="px-3 py-8 sm:px-6">
-      <div className="mx-auto max-w-5xl space-y-6">
+      <div className="w-full space-y-6">
         <Link
           to="/teachers"
           className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B2545] hover:text-[#2E8B00]"

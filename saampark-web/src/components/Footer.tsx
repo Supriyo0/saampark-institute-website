@@ -24,7 +24,7 @@ export function Footer({ overview }: FooterProps) {
   return (
     <>
       <footer className="mt-12 sm:mt-16 px-3 pb-24 lg:pb-8 sm:px-6">
-        <div className="mx-auto max-w-7xl relative overflow-hidden rounded-3xl glass-navy text-white p-5 sm:p-10">
+        <div className="w-full relative overflow-hidden rounded-3xl glass-navy text-white p-5 sm:p-10">
           {/* Subtle ambient glow inside glass footer */}
           <div className="pointer-events-none absolute -top-24 -right-20 h-64 w-64 rounded-full bg-emerald-400/20 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-sky-400/15 blur-3xl" />

@@ -77,7 +77,7 @@ export function CoursesPage() {
 
   return (
     <div className="px-3 py-8 sm:px-6">
-      <div className="mx-auto max-w-7xl space-y-6">
+      <div className="w-full space-y-6">
         {/* Header */}
         <div className="rounded-3xl glass-panel p-6 sm:p-8 space-y-4">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">

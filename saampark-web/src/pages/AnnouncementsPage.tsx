@@ -31,7 +31,7 @@ export function AnnouncementsPage() {
 
   return (
     <div className="px-3 py-8 sm:px-6">
-      <div className="mx-auto max-w-4xl space-y-6">
+      <div className="w-full space-y-6">
         <div className="rounded-3xl glass-panel p-6 sm:p-8">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-600">
             <Bell className="h-4 w-4" />
