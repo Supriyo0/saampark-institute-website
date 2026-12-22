@@ -51,11 +51,11 @@ export function Navbar() {
             className="flex items-center gap-2.5 shrink-0 group"
           >
             <img
-              src="/logo.png"
+              src="/saampark-logo.png"
               alt="Saampark Institute"
               className="h-10 w-auto sm:h-11 object-contain drop-shadow-sm transition-transform group-hover:scale-105"
             />
-            <div className="leading-tight">
+            <div className="leading-tight text-center">
               <span className="block font-display text-base sm:text-lg font-extrabold tracking-tight text-[#0B2545]">
                 SAAMPARK
               </span>

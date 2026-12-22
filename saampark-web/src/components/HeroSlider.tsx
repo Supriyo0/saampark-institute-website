@@ -120,7 +120,7 @@ export function HeroSlider() {
                 <div className="relative flex items-center justify-center shrink-0 p-1">
                   <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.58)_0%,rgba(255,255,255,0.16)_52%,transparent_75%)]" />
                   <img
-                    src="/logo.png"
+                    src="/saampark-logo.png"
                     alt="Saampark Institute"
                     className="relative h-20 w-auto object-contain drop-shadow-[0_0_6px_rgba(255,255,255,0.9)]"
                   />
