@@ -130,7 +130,7 @@ export function HeroSlider() {
                     Saampark LMS
                   </p>
                   <p className="text-xs text-emerald-200">
-                    edu.saampark.com
+                    panel.saamparkinstitute.com
                   </p>
                 </div>
               </div>

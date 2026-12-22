@@ -154,7 +154,7 @@ export function Footer({ overview }: FooterProps) {
                   Ready to join a live cohort?
                 </h4>
                 <p className="text-xs text-slate-200/85 mt-1 leading-relaxed">
-                  Register on edu.saampark.com for instant activation via UPI, Cards, NetBanking, or Installments.
+                  Register on panel.saamparkinstitute.com for instant activation via UPI, Cards, NetBanking, or Installments.
                 </p>
               </div>
               <a

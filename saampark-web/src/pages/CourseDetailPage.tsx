@@ -437,7 +437,7 @@ export function CourseDetailPage() {
                 </p>
               </div>
 
-              {/* Redirect to edu.saampark.com */}
+              {/* Redirect to panel.saamparkinstitute.com */}
               <div className="space-y-2.5">
                 <a
                   href={buyUrl}
@@ -458,7 +458,7 @@ export function CourseDetailPage() {
                   Already Registered? Student Login
                 </a>
                 <p className="text-[11px] text-center text-slate-500">
-                  Redirects securely to <span className="font-semibold">edu.saampark.com</span> for checkout &amp; instant access.
+                  Redirects securely to <span className="font-semibold">panel.saamparkinstitute.com</span> for checkout &amp; instant access.
                 </p>
               </div>
 
