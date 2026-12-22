@@ -12,9 +12,9 @@ import type {
   PublicTeacherProfile,
 } from '../types/api';
 
-export const PUBLIC_API_ORIGIN = 'https://apiedu.saampark.com';
+export const PUBLIC_API_ORIGIN = 'https://api.saamparkinstitute.com';
 export const PUBLIC_API_BASE = `${PUBLIC_API_ORIGIN}/api/v1/public`;
-export const LMS_PORTAL_ORIGIN = 'https://edu.saampark.com';
+export const LMS_PORTAL_ORIGIN = 'https://panel.saamparkinstitute.com';
 
 export const LMS_ROUTES = {
   studentLogin: `${LMS_PORTAL_ORIGIN}/student/login`,
